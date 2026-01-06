@@ -1,0 +1,8 @@
+- What it is: Python is a high-level, interpreted programming language created by Guido van Rossum in 1991.
+- Key features:
+- Simple, readable syntax (looks close to English).
+- Cross-platform (runs on Windows, macOS, Linux).
+- Dynamically typed (no need to declare variable types).
+- Huge standard library and third-party ecosystem.
+- Why it’s popular: Easy to learn, versatile, and widely used in web development, data science, machine learning, automation, and more.
+- Best for Ai and Bots development 
